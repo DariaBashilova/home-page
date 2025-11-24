@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Главный Экран</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="screen home-screen">
+      <header class="header">
+        <div class="status-bar">
+          <span>9:41</span>
+          <div class="status-icons">
+            <img src="./img/Mobile.png" alt="" />
+            <img src="./img/Wifi.png" alt="" />
+            <img src="./img/Battery.png" alt="" />
+          </div>
+        </div>
+        <div class="top-nav">
+          <div class="user-profile">
+            <img src="./img/Ava.png" alt="" />
+            <span>Charlotte</span>
+            <img src="./img/Vector.png" alt="" />
+          </div>
+          <div class="header-icons">
+            <img src="./img/iconWrap.png" />
+          </div>
+        </div>
+      </header>
+
+      <nav class="main-tabs">
+        <div class="tab-item">
+          <img src="./img/Earth-2--Streamline-Sharp.png" alt="" /><span
+            >Travel</span
+          >
+        </div>
+        <div class="tab-item">
+          <img src="./img/Transfer-Cart--Streamline-Sharp.png" alt="" /><span
+            >Delivery</span
+          >
+        </div>
+        <div class="tab-item active">
+          <img src="./img/Gift-2--Streamline-Sharp.png" alt="" /><span
+            >Bonuses</span
+          >
+        </div>
+        <div class="tab-item">
+          <img
+            src="./img/Customer-Support-1--Streamline-Sharp.png"
+            alt=""
+          /><span>Support</span>
+        </div>
+      </nav>
+
+      <section class="balance-cards">
+        <div class="card current-balance">
+          <img src="./img/Mastercard.png" alt="" class="mastercard" />
+          <span class="amount">$4,098.12</span>
+          <span class="details">Debit <span class="dots">•• 4385</span></span>
+        </div>
+        <div class="card virtual-balance">
+          <img src="./img/Mastercard.png" alt="" class="mastercard" />
+          <span class="amount">$14.71</span>
+          <span class="details">Virtual <span class="dots">•• 9081</span></span>
+        </div>
+        <div class="add-card">
+          <button class="add-button">+</button>
+        </div>
+      </section>
+
+<section class="expenses-summary">
+  <div class="expenses-header">
+    <h3>Expenses in <span class="accent">June</span></h3>
+    <span>$5,091</span>
+  </div>
+  <div class="progress-container">
+    <div class="progress-bar">
+      <div class="progress-fill-1" style="width: 30%"></div>
+      <div class="progress-fill-2" style="width: 25%"></div>
+      <div class="progress-fill-3" style="width: 25%"></div>
+      <div class="progress-fill-4" style="width: 19%"></div>
+    </div>
+  </div>
+</section>
+
+      <section class="transactions">
+        <h3>Today</h3>
+        <div class="transaction-item">
+          <img src="./img/Avatar.png" class="avatar" alt="" />
+          <div class="transaction-details">
+            <span class="name">Matthew Billson</span>
+            <span class="type"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+              >
+                <path fill="#ff6600"
+                  d="M8 8c-1.1 1.1-2 2.9-2 4 0 2.6 3.4 6 6 6s6-3.4 6-6-3.4-6-6-6c-1.1 0-2.9.9-4 2"
+                /></svg>Money Transfer</span
+            >
+          </div>
+          <div class="transaction-info">
+            <span class="amount">$56.19</span>
+            <span class="date">Jun 9, 12:08</span>
+          </div>
+        </div>
+        <h3>Yesterday</h3>
+        <div class="transaction-item">
+          <img src="img/S.png" class="avatar starbucks" alt="" />
+          <div class="transaction-details">
+            <span class="name">Starbucks</span>
+            <span class="type"><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+              >
+                <path fill="#ff6600"
+                  d="M8 8c-1.1 1.1-2 2.9-2 4 0 2.6 3.4 6 6 6s6-3.4 6-6-3.4-6-6-6c-1.1 0-2.9.9-4 2"
+                /></svg>Food</span>
+          </div>
+          <div class="transaction-info">
+            <span class="amount">$122.47</span>
+            <span class="date">Jun 8, 19:21</span>
+          </div>
+        </div>
+        <div class="transaction-item">
+          <img src="./img/N.png" class="avatar netflix" alt="" />
+          <div class="transaction-details">
+            <span class="name">Netflix</span>
+            <span class="type"><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="12"
+                height="12"
+                viewBox="0 0 24 24"
+              >
+                <path fill="#ff6600"
+                  d="M8 8c-1.1 1.1-2 2.9-2 4 0 2.6 3.4 6 6 6s6-3.4 6-6-3.4-6-6-6c-1.1 0-2.9.9-4 2"
+                /></svg>Entertainment</span>
+          </div>
+          <div class="transaction-info">
+            <span class="amount">$13.17</span>
+            <span class="date">Jun 8, 08:53</span>
+          </div>
+        </div>
+      </section>
+
+      <nav class="bottom-nav">
+        <a href="#" class="nav-item active"
+          ><img src="./img/Home-1--Streamline-Sharp.png" alt="" /><span
+            >Home</span
+          ></a
+        >
+        <a href="#" class="nav-item"
+          ><img
+            src="./img/Investing-And-Banking--Streamline-Sharp.png"
+            alt=""
+          /><span>Payments</span></a
+        >
+        <a href="#" class="nav-item"
+          ><img src="./img/Alarm-Clock--Streamline-Sharp.png" alt="" /><span
+            >History</span
+          ></a
+        >
+        <a href="#" class="nav-item"
+          ><img src="./img/Pie-Chart--Streamline-Sharp.png" alt="" /><span
+            >Analytics</span
+          ></a
+        >
+        <a href="#" class="nav-item"
+          ><img
+            src="./img/Chat-Two-Bubbles-Oval--Streamline-Sharp.png"
+            alt=""
+          /><span>Chats</span></a
+        >
+      </nav>
+            <svg class="line" xmlns="http://www.w3.org/2000/svg" width="150" height="5.333" viewBox="0 0 131 4">
+  <line x1="0" y1="2" x2="131" y2="2" stroke="white" stroke-width="2"/>
+</svg>
+    </div>
+  </body>
+</html>

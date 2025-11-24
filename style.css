@@ -1,0 +1,326 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  background-color: #1a1a1a;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+.screen {
+  width: 375px;
+  min-height: 812px;
+  background-color: #000;
+  border-radius: 40px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  position: relative;
+}
+
+.status-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 25px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.status-bar .status-icons {
+  display: flex;
+  gap: 5px;
+}
+
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px 15px;
+  color: #fff;
+}
+
+.home-screen .user-profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.home-screen .header-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.main-tabs {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+}
+
+.main-tabs .tab-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.main-tabs .tab-item.active i {
+  background-color: #ff8c00;
+  color: #000;
+}
+.main-tabs .tab-item.active {
+  color: #fff;
+}
+
+.balance-cards {
+  display: flex;
+  gap: 15px;
+  padding: 0 20px;
+  margin-bottom: 25px;
+}
+
+.card {
+  flex: 1;
+  border-radius: 20px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  font-weight: 500;
+}
+
+.card .label {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 5px;
+}
+
+.card .amount {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.card .details {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.current-balance {
+  background: linear-gradient(135deg, #ff8c00, #ff6600);
+  color: #fff;
+}
+
+.virtual-balance {
+  background-color: #2e2e2e;
+  color: #fff;
+}
+
+.mastercard {
+  width: 26px;
+  height: 16px;
+  margin-bottom: 13px;
+}
+
+.expenses-summary {
+  padding: 0 20px;
+  margin-bottom: 25px;
+}
+
+.expenses-summary .expenses-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+
+.expenses-summary h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.expenses-summary span {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.dots {
+  padding-left: 35px;
+}
+
+.add-card {
+  background-color: #0f0f0f;
+  border-radius: 20px;
+}
+
+.add-button {
+  background-color: transparent;
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 50%;
+  padding: 35px 5px;
+  font-size: 30px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.accent {
+  color: #ff6600 !important;
+}
+
+.progress-container {
+  display: flex;
+  gap: 0;
+  width: 100%;
+  align-items: center;
+}
+
+.progress-bar {
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  width: 100%;
+  gap: 2px;
+}
+
+.progress-fill-1,
+.progress-fill-2,
+.progress-fill-3,
+.progress-fill-4 {
+  height: 100%;
+  flex-shrink: 0;
+  flex-grow: 0;
+  border-radius: 4px;
+}
+.progress-fill-1 {
+  background-color: #cc3f02;
+}
+
+.progress-fill-2 {
+  background-color: #fe5900;
+}
+
+.progress-fill-3 {
+  background-color: #ff9332;
+}
+
+.progress-fill-4 {
+  background-color: #ffd8a5;
+}
+
+.transactions {
+  padding: 0 20px;
+  flex-grow: 1;
+  padding-bottom: 100px;
+}
+
+.transactions h3 {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 20px 0 15px;
+}
+
+.transaction-item {
+  display: flex;
+  align-items: center;
+  padding: 15px 16px;
+  background-color: #0f0f0f;
+  border-radius: 15px;
+}
+
+.transaction-item .avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 30%;
+  margin-right: 15px;
+  flex-shrink: 0;
+}
+
+.transaction-item .transaction-details {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.transaction-item .name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.transaction-item .type {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.transaction-item .transaction-info {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+}
+
+.transaction-item .transaction-info .amount {
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.transaction-item .transaction-info .date {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.transaction-item:last-child {
+  margin-top: 5px;
+}
+
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #000;
+  padding: 10px 0 30px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.bottom-nav .nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 11px;
+  gap: 5px;
+}
+
+.bottom-nav .nav-item.active {
+  color: #ff8c00;
+}
+
+.line {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(
+    -50%
+  );
+  z-index: 10;
+}
